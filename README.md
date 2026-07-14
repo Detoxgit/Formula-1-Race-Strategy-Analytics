@@ -1,6 +1,8 @@
 # 🏎️ Formula 1 Race Strategy Analytics
 
-A data analytics project exploring over 70 years of Formula 1 history using Python. The project analyzes driver performance, constructor dominance, qualifying impact, pit stop strategies, and race reliability through exploratory data analysis and data visualization.
+A data analytics project exploring over 70 years of Formula 1 history using **Python, NumPy, Pandas, Matplotlib, and Seaborn**. The project analyzes constructor dominance, driver performance, qualifying impact, pit stop strategies, and race reliability using exploratory data analysis and visualization.
+
+---
 
 ## Tech Stack
 
@@ -16,11 +18,11 @@ A data analytics project exploring over 70 years of Formula 1 history using Pyth
 ## Project Highlights
 
 - Cleaned and merged multiple Formula 1 datasets.
-- Performed exploratory data analysis (EDA) on race, driver, and constructor performance.
-- Analyzed qualifying position vs race results.
-- Studied pit stop strategies and their impact on finishing position.
-- Evaluated constructor and driver reliability using DNF rates.
-- Visualized insights using professional charts.
+- Performed exploratory data analysis (EDA).
+- Analyzed constructor and driver performance.
+- Studied the effect of qualifying position on race results.
+- Evaluated pit stop strategies and reliability metrics.
+- Created insightful visualizations to uncover racing trends.
 
 ---
 
@@ -39,78 +41,88 @@ The project uses the **Formula 1 World Championship (1950–2024)** dataset cont
 
 ---
 
-# Key Insights
+## Key Insights
 
 - Ferrari leads all constructors in championship points and race wins.
 - Lewis Hamilton holds the highest career points and race wins.
-- Starting grid position strongly influences finishing position.
-- Most races are completed using one or two pit stop strategies.
-- Monaco has recorded the highest number of DNFs.
+- Qualifying position strongly impacts race results.
+- Most races follow a one or two pit stop strategy.
+- Monaco records the highest number of DNFs.
 - Italy has hosted the most Formula 1 Grand Prix events.
 
 ---
 
 # Visualizations
 
-### Constructor Performance
+## Constructor Analysis
 
-![Constructors Points](screenshots/top%20constructors%20points.png)
+![Championship Points](screenshots/Constructor%20Analysis/top%20constructors%20points.png)
 
-![Constructor Wins](screenshots/top%20constructors%20by%20race%20wins.png)
+![Race Wins](screenshots/Constructor%20Analysis/top%20constructors%20by%20race%20wins.png)
 
----
+![Average Finish Position](screenshots/Constructor%20Analysis/best%20position%20constructor.png)
 
-### Driver Performance
-
-![Driver Points](screenshots/top%20drivers%20by%20points.png)
-
-![Driver Wins](screenshots/top%20drivers%20by%20race%20wins.png)
-
-![Podium Percentage](screenshots/drivers%20podium%20pecentage.png)
+![Races Per Season](screenshots/Constructor%20Analysis/no%20of%20races%20per%20season.png)
 
 ---
 
-### Qualifying Analysis
+## Driver Analysis
 
-![Grid vs Finish](screenshots/position%20vs%20finish.png)
+![Career Points](screenshots/Driver%20analysis/top%20drivers%20by%20points.png)
 
-![Pole Starts](screenshots/pole%20start%20vs%20pole%20wins.png)
+![Race Wins](screenshots/Driver%20analysis/top%20drivers%20by%20race%20wins.png)
 
-![Positions Gained](screenshots/avg%20position%20gained.png)
+![Podium Percentage](screenshots/Driver%20analysis/drivers%20podium%20pecentage.png)
 
----
-
-### Pit Stop Strategy
-
-![Fastest Pit Stops](screenshots/Fastest%20Constructors%20by%20pit%20stop%20time.png)
-
-![Pit Stop Distribution](screenshots/pit%20stops%20per%20race.png)
-
-![Pit Stops vs Finish](screenshots/avg%20finish%20vs%20no%20of%20pit%20stops.png)
+![Positions Gained](screenshots/Driver%20analysis/drivers%20gaining%20most%20positions.png)
 
 ---
 
-### Reliability Analysis
+## Qualifying Performance Analysis
 
-![Reliable Constructors](screenshots/reliable%20constructors.png)
+![Grid vs Finish](screenshots/Qualifying%20Performance%20analysis/position%20vs%20finish.png)
 
-![Reliable Drivers](screenshots/reliable%20drivers.png)
+![Pole Starts vs Pole Wins](screenshots/Qualifying%20Performance%20analysis/pole%20start%20vs%20pole%20wins.png)
 
-![Circuit DNFs](screenshots/circuits%20with%20most%20dnf.png)
+![Average Positions Gained](screenshots/Qualifying%20Performance%20analysis/avg%20position%20gained.png)
 
-![Countries Hosting F1](screenshots/countries%20hosting%20f1.png)
+---
+
+## Pit Stop Analysis
+
+![Fastest Constructors](screenshots/Pit%20stop%20analysis/Fastest%20Constructors%20by%20pit%20stop%20time.png)
+
+![Pit Stop Distribution](screenshots/Pit%20stop%20analysis/pit%20stops%20per%20race.png)
+
+![Pit Stops vs Finish](screenshots/Pit%20stop%20analysis/avg%20finish%20vs%20no%20of%20pit%20stops.png)
+
+---
+
+## Circuit & Reliability Analysis
+
+![Reliable Constructors](screenshots/Circuit%20and%20reliability%20analysis/reliable%20constructors.png)
+
+![Reliable Drivers](screenshots/Circuit%20and%20reliability%20analysis/reliable%20drivers.png)
+
+![Circuit DNFs](screenshots/Circuit%20and%20reliability%20analysis/circuits%20with%20most%20dnf.png)
+
+![Countries Hosting F1](screenshots/Circuit%20and%20reliability%20analysis/countries%20hosting%20f1.png)
 
 ---
 
 ## Project Structure
 
-```
+```text
 Formula1-Race-Strategy-Analytics/
 │
 ├── data/
 ├── screenshots/
+│   ├── Constructor Analysis/
+│   ├── Driver analysis/
+│   ├── Qualifying Performance analysis/
+│   ├── Pit stop analysis/
+│   └── Circuit and reliability analysis/
+│
 ├── Formula1_Race_Strategy_Analytics.ipynb
 └── README.md
 ```
-
----
